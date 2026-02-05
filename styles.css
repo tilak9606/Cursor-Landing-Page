@@ -346,15 +346,15 @@ nav {
 }
 
 .recent-header {
-position: relative;
+  position: relative;
 }
 
 .recent-high {
   display: flex;
   justify-content: left;
   align-items: flex-start;
-     position: sticky;
-    top: 62px;
+  position: sticky;
+  top: 62px;
 }
 
 .recent-cards {
@@ -438,8 +438,27 @@ footer .links {
   display: inline-flex;
   gap: 10px;
   margin-right: 20px;
+  padding: 4px 16px;
+  border-radius: 50px;
+  background-color: #d6d6d6;
+  border: 1px solid #d6d6d6;
 }
+.button-div button {
+  background: transparent;
+  color: #181818;
 
+  border-radius: 999px;
+  font-size: 14px;
+}
+.language {
+  display: inline-flex;
+  gap: 10px;
+  margin-right: 20px;
+  padding: 4px 16px;
+  border-radius: 50px;
+  background-color: #d6d6d6;
+  border: 1px solid #d6d6d6;
+}
 .bottom {
   display: flex;
   justify-content: space-between;
